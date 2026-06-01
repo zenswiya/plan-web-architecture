@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Architecture Planner"
+  short_description: "Create launch-ready web architecture design docs"
+  default_prompt: "Use $plan-web-architecture to create a launch-ready Web development design document before implementation."
